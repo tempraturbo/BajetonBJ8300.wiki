@@ -1,0 +1,1 @@
+Esta wiki é gerada de [`docs/wiki`](https://github.com/tempraturbo/BajetonBJ8300/tree/main/docs/wiki) (commit `8279513`): as mudanças entram por lá. · This wiki is generated from `docs/wiki` (commit `8279513`): changes go in there. · [💚 Doar / Donate](https://www.paypal.com/donate/?hosted_button_id=2VPWYBMKBSJX6)
