@@ -4,7 +4,7 @@
 
 [🏠 Página inicial](https://github.com/tempraturbo/BajetonBJ8300)
 
-A documentação completa do firmware TEMPRA V4.1T e do Tempra Link. Para começar rápido, a
+A documentação completa do firmware TEMPRA V4.2T e do Tempra Link. Para começar rápido, a
 [página inicial](https://github.com/tempraturbo/BajetonBJ8300) tem o resumo e os dois caminhos para gravar.
 
 | | |
