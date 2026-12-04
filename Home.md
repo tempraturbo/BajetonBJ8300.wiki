@@ -9,11 +9,11 @@ A documentação completa do firmware TEMPRA V4.6T e do Tempra Link. Para começ
 
 | | |
 |---|---|
-| 📻 **[Funções do rádio](Fun%C3%A7%C3%B5es-do-r%C3%A1dio)** | o menu em 19 pastas, o TRIPLE, o APRS, o Morse, os bancos, a tela nova e tudo o que mudou da V0.12 |
-| 💻 **[Tempra Link](Manual-do-Tempra-Link)** | o manual, página por página, com as telas |
+| 📻 **[Funções do rádio](Fun%C3%A7%C3%B5es-do-r%C3%A1dio)** | o manual do rádio: o teclado e os atalhos, a tela principal, o menu e cada item das 19 pastas |
+| 💻 **[Tempra Link](Manual-do-Tempra-Link)** | o manual, na ordem das páginas do programa, com as telas |
 | 📥 **[Gravar o firmware](Gravar-o-firmware)** | os dois caminhos, o driver do cabo, os erros e a volta ao de fábrica |
 | 🔌 **[CHIRP](Usando-o-CHIRP)** | o módulo, os bancos no CHIRP e como o driver funciona |
-| 🗂️ **[Versões](Vers%C3%B5es)** e **[histórico](https://github.com/tempraturbo/BajetonBJ8300/blob/main/docs/historico.md)** | cada versão, o que mudou e por quê |
+| 🗂️ **[Versões](Vers%C3%B5es)** e **[histórico](https://github.com/tempraturbo/BajetonBJ8300/blob/main/docs/historico.md)** | cada versão, o que mudou e por quê, e tudo o que mudou desde a V0.12 |
 | 🔬 **[Engenharia reversa](https://github.com/tempraturbo/BajetonBJ8300/blob/main/docs/engenharia-reversa.md)** | como o firmware de fábrica foi aberto e modificado |
 | 🛠️ **[Desenvolvimento](Desenvolvimento)** | compilar, as ferramentas do cabo, o espaço e a estrutura do repositório |
 

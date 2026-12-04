@@ -9,11 +9,11 @@ The full documentation of the TEMPRA V4.6T firmware and of Tempra Link. For a qu
 
 | | |
 |---|---|
-| 📻 **[Radio features](Radio-features)** | the 19-folder menu, TRIPLE, APRS, Morse, the banks, the new screen and everything that changed from V0.12 |
-| 💻 **[Tempra Link](Tempra-Link-manual)** | the manual, page by page, with the screens |
+| 📻 **[Radio features](Radio-features)** | the radio's manual: the keypad and shortcuts, the main screen, the menu and every item of the 19 folders |
+| 💻 **[Tempra Link](Tempra-Link-manual)** | the manual, in the order of the program's pages, with the screens |
 | 📥 **[Flashing the firmware](Flashing-the-firmware)** | both ways, the cable driver, errors and going back to stock |
 | 🔌 **[CHIRP](Using-CHIRP)** | the module, the banks in CHIRP and how the driver works |
-| 🗂️ **[Releases](Versions)** and **[changelog](https://github.com/tempraturbo/BajetonBJ8300/blob/main/docs/changelog.md)** | every version, what changed and why |
+| 🗂️ **[Releases](Versions)** and **[changelog](https://github.com/tempraturbo/BajetonBJ8300/blob/main/docs/changelog.md)** | every version, what changed and why, and everything that changed since V0.12 |
 | 🔬 **[Reverse engineering](https://github.com/tempraturbo/BajetonBJ8300/blob/main/docs/reverse-engineering.md)** | how the stock firmware was opened and modified |
 | 🛠️ **[Development](Development)** | building, the cable tools, the space budget and the repository layout |
 
