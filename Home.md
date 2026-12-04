@@ -4,12 +4,12 @@
 
 [🏠 Página inicial](https://github.com/tempraturbo/BajetonBJ8300)
 
-A documentação completa do firmware TEMPRA V4.5T e do Tempra Link. Para começar rápido, a
+A documentação completa do firmware TEMPRA V4.6T e do Tempra Link. Para começar rápido, a
 [página inicial](https://github.com/tempraturbo/BajetonBJ8300) tem o resumo e os dois caminhos para gravar.
 
 | | |
 |---|---|
-| 📻 **[Funções do rádio](Fun%C3%A7%C3%B5es-do-r%C3%A1dio)** | o menu em 17 pastas, o TRIPLE, o APRS, o Morse, os bancos, a tela nova e tudo o que mudou da V0.12 |
+| 📻 **[Funções do rádio](Fun%C3%A7%C3%B5es-do-r%C3%A1dio)** | o menu em 19 pastas, o TRIPLE, o APRS, o Morse, os bancos, a tela nova e tudo o que mudou da V0.12 |
 | 💻 **[Tempra Link](Manual-do-Tempra-Link)** | o manual, página por página, com as telas |
 | 📥 **[Gravar o firmware](Gravar-o-firmware)** | os dois caminhos, o driver do cabo, os erros e a volta ao de fábrica |
 | 🔌 **[CHIRP](Usando-o-CHIRP)** | o módulo, os bancos no CHIRP e como o driver funciona |

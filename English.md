@@ -4,12 +4,12 @@
 
 [🏠 Home page](https://github.com/tempraturbo/BajetonBJ8300/blob/main/README.en.md)
 
-The full documentation of the TEMPRA V4.5T firmware and of Tempra Link. For a quick start, the
+The full documentation of the TEMPRA V4.6T firmware and of Tempra Link. For a quick start, the
 [home page](https://github.com/tempraturbo/BajetonBJ8300/blob/main/README.en.md) has the summary and both ways to flash.
 
 | | |
 |---|---|
-| 📻 **[Radio features](Radio-features)** | the 17-folder menu, TRIPLE, APRS, Morse, the banks, the new screen and everything that changed from V0.12 |
+| 📻 **[Radio features](Radio-features)** | the 19-folder menu, TRIPLE, APRS, Morse, the banks, the new screen and everything that changed from V0.12 |
 | 💻 **[Tempra Link](Tempra-Link-manual)** | the manual, page by page, with the screens |
 | 📥 **[Flashing the firmware](Flashing-the-firmware)** | both ways, the cable driver, errors and going back to stock |
 | 🔌 **[CHIRP](Using-CHIRP)** | the module, the banks in CHIRP and how the driver works |
