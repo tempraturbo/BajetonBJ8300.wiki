@@ -4,14 +4,15 @@
 
 [🏠 Página inicial](https://github.com/tempraturbo/BajetonBJ8300)
 
-A documentação completa do firmware TEMPRA V4.6T e do Tempra Link. Para começar rápido, a
+A documentação completa do firmware TEMPRA V4.7T e do Tempra Link. Para começar rápido, a
 [página inicial](https://github.com/tempraturbo/BajetonBJ8300) tem o resumo e os dois caminhos para gravar.
 
 | | |
 |---|---|
-| 📻 **[Funções do rádio](Fun%C3%A7%C3%B5es-do-r%C3%A1dio)** | o manual do rádio: o teclado e os atalhos, a tela principal, o menu e cada item das 19 pastas |
+| 📻 **[Funções do rádio](Fun%C3%A7%C3%B5es-do-r%C3%A1dio)** | o manual do rádio: o teclado e os atalhos, a tela principal, o menu e cada item das 20 pastas |
 | 💻 **[Tempra Link](Manual-do-Tempra-Link)** | o manual, na ordem das páginas do programa, com as telas |
 | 📥 **[Gravar o firmware](Gravar-o-firmware)** | os dois caminhos, o driver do cabo, os erros e a volta ao de fábrica |
+| 📟 **[No KSUN HF123D](Usar-no-KSUN-HF123D)** | o mesmo firmware nele: as teclas, como gravar e como voltar ao de fábrica |
 | 🔌 **[CHIRP](Usando-o-CHIRP)** | o módulo, os bancos no CHIRP e como o driver funciona |
 | 🗂️ **[Versões](Vers%C3%B5es)** e **[histórico](https://github.com/tempraturbo/BajetonBJ8300/blob/main/docs/historico.md)** | cada versão, o que mudou e por quê, e tudo o que mudou desde a V0.12 |
 | 🔬 **[Engenharia reversa](https://github.com/tempraturbo/BajetonBJ8300/blob/main/docs/engenharia-reversa.md)** | como o firmware de fábrica foi aberto e modificado |
