@@ -11,6 +11,7 @@ A documentação completa do firmware TEMPRA V4.7T e do Tempra Link. Para começ
 |---|---|
 | 📻 **[Funções do rádio](Fun%C3%A7%C3%B5es-do-r%C3%A1dio)** | o manual do rádio: o teclado e os atalhos, a tela principal, o menu e cada item das 20 pastas |
 | 💻 **[Tempra Link](Manual-do-Tempra-Link)** | o manual, na ordem das páginas do programa, com as telas |
+| 📱 **[Tempra Link no Android](Tempra-Link-no-Android)** | o app do celular, que está na [Play Store](https://play.google.com/store/apps/details?id=com.tempraturbo.tempralink): conectar, o controle remoto, os canais, os ajustes e os backups |
 | 📥 **[Gravar o firmware](Gravar-o-firmware)** | os dois caminhos, o driver do cabo, os erros e a volta ao de fábrica |
 | 📟 **[No KSUN HF123D](Usar-no-KSUN-HF123D)** | o mesmo firmware nele: as teclas, como gravar e como voltar ao de fábrica |
 | 🔌 **[CHIRP](Usando-o-CHIRP)** | o módulo, os bancos no CHIRP e como o driver funciona |
